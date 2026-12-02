@@ -2,7 +2,7 @@ import React from "react";
 import MainLayout from "../components/Layouts/MainLayout";
 import Card from "../components/Elements/Card";
 
-function DashboardPage() {
+function dashboard() {
   return (
     <>
      	<MainLayout>
@@ -51,4 +51,4 @@ function DashboardPage() {
   );
 }
 
-export default DashboardPage;
+export default dashboard;
