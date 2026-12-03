@@ -1,7 +1,7 @@
 import React from "react"; 
 
 function Card(props) {
-  const { title, link = false, desc } = props;
+  const { title, desc, link } = props;
 
   return (
     <div className="h-full flex flex-col">

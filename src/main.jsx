@@ -20,6 +20,6 @@ import MainLayout from './components/Layouts/MainLayout.jsx';
 
 createRoot(document.getElementById('root')).render(
   <StrictMode>
-    <PageDashboard />
+    <App />
   </StrictMode>
 )
