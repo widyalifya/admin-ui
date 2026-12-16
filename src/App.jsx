@@ -1,26 +1,38 @@
 import "./App.css";
-import { createBrowserRouter, RouterProvider } from "react-router-dom";
+import { createBrowserRouter, Link, RouterProvider } from "react-router-dom";
+import SignIn from "./pages/SignIn";
+import SignUp from "./pages/SignUp";
+import ErrorPage from "./pages/Erorr";
 import DashboardPage from "./pages/dashboard";
 import BalancePage from "./pages/balance";
-import LoginPage from "./pages/Login";
 
 function App() {
   const myRouter = createBrowserRouter([
     {
       path: "/",
-      element: <DashboardPage />,
+      element: <DashboardPage/>,
+      errorElement: <ErrorPage/>,
+    },
+
+    {
+      path: "/login",
+      element: <SignIn/>,
+    },
+    {
+      path: "/register",
+      element: <SignUp/>,
     },
     {
       path: "/balance",
       element: <BalancePage />,
     },
-    {
-      path: "/login",
-      element: <LoginPage />,
-    },
   ]);
 
-  return <RouterProvider router={myRouter} />;
+  return (
+    <>
+      <RouterProvider router={myRouter} />
+    </>
+  );
 }
 
 export default App;

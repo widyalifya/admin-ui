@@ -4,7 +4,7 @@ import Input from "../Elements/Input";
 import Icon from "../Elements/Icon";
 import NotificationsIcon from '@mui/icons-material/Notifications';
 import { NavLink } from "react-router-dom";
-import { ThemeContext } from "../../context/themeContext";
+import { ThemeContext } from "../../context/ThemeContext";
 
 function MainLayout(props) {
   const { children } = props;
@@ -70,7 +70,7 @@ const { theme, setTheme } = useContext(ThemeContext);
             </div>
           </div>
           <div>
-            <NavLink to="/Login">
+            <NavLink to="/login">
             	<div className="flex bg-special-bg3 text-white px-4 py-3 rounded-md">
                 <div className="mx-auto sm:mx-0 text-primary">
                   <Icon.Logout />
