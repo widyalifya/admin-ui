@@ -5,7 +5,7 @@ function UserCard(props) {
     const [clicked, setClicked] = useState(false);
     //console.log(props);
     //console.log(rest);
-    console.log(Object.entries(rest));
+    // console.log(Object.entries(rest));
 
  return (
         <div className="bg-white p-6 rounded-lg shadow hover:shadow-md transition-shadow">

@@ -16,6 +16,7 @@ import MainLayout from './components/Layouts/MainLayout.jsx';
 //import Parent from "./latihan/Parent.jsx";
 //import { CounterContextProvider } from "./context/themeContext.jsx";
 import { ThemeContextProvider } from './context/ThemeContext.jsx';
+import { AuthContextProvider } from './context/authContext.jsx';
 import Form from "./latihan/Form.jsx";
 
 
@@ -24,9 +25,11 @@ import Form from "./latihan/Form.jsx";
 
 createRoot(document.getElementById('root')).render(
   <StrictMode>
-    <ThemeContextProvider>
-       <App />
-    </ThemeContextProvider>
+    <AuthContextProvider>
+      <ThemeContextProvider>
+          <App />
+      </ThemeContextProvider>
+    </AuthContextProvider>
   </StrictMode>
 )
 
